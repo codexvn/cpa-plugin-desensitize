@@ -159,7 +159,7 @@ func handleMethod(method string, raw []byte) (any, error) {
 			runtimeState.app.dav = cfg.WebDAV
 			runtimeState.app.ops.Unlock()
 		}
-		return map[string]any{"schema_version": 8, "metadata": map[string]any{"Name": "cpa-plugin-desensitize", "Version": "0.1.0", "Author": "local", "GitHubRepository": "unpublished", "ConfigFields": []any{}}, "capabilities": map[string]any{"request_body_patcher_after": true, "management_api": true}}, nil
+		return map[string]any{"schema_version": 8, "metadata": map[string]any{"Name": "cpa-plugin-desensitize", "Version": "0.1.0", "Author": "local", "GitHubRepository": "https://github.com/codexvn/cpa-plugin-desensitize", "ConfigFields": []any{}}, "capabilities": map[string]any{"request_body_patcher_after": true, "management_api": true}}, nil
 	}
 	runtimeState.RLock()
 	a := runtimeState.app
