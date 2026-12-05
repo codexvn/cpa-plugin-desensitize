@@ -1,0 +1,37 @@
+# Go build and test artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.test
+*.out
+/cpa-plugin-desensitize.h
+/build/
+/dist/
+
+# Local configuration and credentials
+.env
+.env.*
+*.env
+config.yaml
+config.yml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.yaml
+credentials.yml
+auths/
+
+# Local plugin state and backups
+entries.json
+.entries-*
+*backup*.json
+*.backup
+data/
+backups/
+
+# Logs
+*.log
